@@ -24,11 +24,11 @@ Refer to [typescript's documentation](https://www.typescriptlang.org/docs/handbo
 ```
 {
     "compilerOptions": {
-        "target": "es5",
         "lib": [
             "dom",
             "es2015"
-        ]
+        ],
+        "target": "es5"
     },
     "include": [
         "src/**/*"
@@ -39,7 +39,6 @@ Refer to [typescript's documentation](https://www.typescriptlang.org/docs/handbo
 ### Webpack
 
 Refer to [webpack's documentation](https://webpack.js.org/configuration/) for an overview of the configuration file. In VS Code, create a file called ```webpack.config.js``` in the root folder.
-
 
 ```
 var path = require("path");
