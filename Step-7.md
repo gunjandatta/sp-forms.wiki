@@ -45,7 +45,7 @@ We are creating two rows containing dropdowns. The first will be linked to the a
 * Cancel button should click the default "cancel" button, retrieved from the common init method
 * Save button is linked to the onSave method
 
-### [file.ts](https://raw.githubusercontent.com/gunjandatta/sp-forms/master/src/file.ts)
+### [newForm.ts](https://raw.githubusercontent.com/gunjandatta/sp-forms/master/src/forms/newForm.ts)
 
 ```ts
 import { Components, Helper, List } from "gd-sprest-bs";
