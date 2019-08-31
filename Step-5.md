@@ -1,6 +1,6 @@
 ### [[Previous Step|Step 4]]
 
-## Component
+## Common Methods
 
 ### Code Overview
 
