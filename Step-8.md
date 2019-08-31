@@ -27,7 +27,7 @@ Since we are only displaying the information, we will use the "isReadOnly" prope
 * Cancel button should go back to the default list view
 * Edit button should go to the edit form
 
-### [editForm.ts](https://raw.githubusercontent.com/gunjandatta/sp-forms/master/src/forms/editForm.ts)
+### [displayForm.ts](https://raw.githubusercontent.com/gunjandatta/sp-forms/master/src/forms/displayForm.ts)
 
 ```ts
 import { Components, Helper, List } from "gd-sprest-bs";
