@@ -11,8 +11,8 @@ This code example will create a custom form for storing session information. The
 ### Source Code
 
 - [[src/cfg.ts|Step 4]] - Define the SharePoint assets.
-- [[src/forms/common.ts|Step 5]] - Copy the common methods for the forms components.
-- [[src/forms/(index files)|Step 6]] - Define the custom intellisense for the form.
+- [[src/forms/index.d.ts|Step 5]] - Define the custom intellisense for the form.
+- [[src/forms/common.ts|Step 6]] - Copy the common methods for the forms components.
 - [[src/forms/new.ts|Step 7]] - Create the new form, displaying a parent/child dropdown example.
 - [[src/forms/display.ts|Step 8]] - Create the display form.
 - [[src/forms/edit.ts|Step 9]] - Create the edit form.
