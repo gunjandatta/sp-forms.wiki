@@ -8,10 +8,10 @@ The new form will display the available day/time slots for a selected session. T
 
 We will use [bootstrap components](https://getbootstrap.com/docs/4.3/components) for this solution.
 
-[Jumbotron] - Displays information about the form
-[Alert] - Hidden by default, for any issues
-[Form] - Displays the sessions and available slots, when selected
-[Button Group] - Save and Cancel buttons
+[Jumbotron](https://getbootstrap.com/docs/4.3/components/jumbotron/) - Displays information about the form
+[Alert](https://getbootstrap.com/docs/4.3/components/alerts/) - Hidden by default, for any issues
+[Form](https://getbootstrap.com/docs/4.3/components/forms/) - Displays the sessions and available slots, when selected
+[Button Group](https://getbootstrap.com/docs/4.3/components/button-group/) - Save and Cancel buttons
 
 ### Code Overview
 
