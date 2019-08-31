@@ -21,7 +21,7 @@ These are some common methods for the form.
           * selectedId is an optional value which selects a session value, if matched
           * Updates the dropdown component with the sessions, used by the child dropdown component in the forms
 
-### [common.ts](https://raw.githubusercontent.com/gunjandatta/sp-forms/master/src/common.ts)
+### [common.ts](https://raw.githubusercontent.com/gunjandatta/sp-forms/master/src/forms/common.ts)
 
 ```ts
 import { Components } from "gd-sprest-bs";
