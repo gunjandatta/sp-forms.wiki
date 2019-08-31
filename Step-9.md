@@ -2,11 +2,26 @@
 
 ## Edit Form
 
+The edit form will display mirror the new form. We will need to enhance it to default the values of the dropdown, and update the existing list item instead of adding.
+
+### Design
+
+We will use [bootstrap components](https://getbootstrap.com/docs/4.3/components) for this solution.
+
+* [Jumbotron](https://getbootstrap.com/docs/4.3/components/jumbotron/) - Displays information about the form
+* [Alert](https://getbootstrap.com/docs/4.3/components/alerts/) - Hidden by default, for any issues
+* [Form](https://getbootstrap.com/docs/4.3/components/forms/) - Displays the sessions and available slots, when selected
+* [Button Group](https://getbootstrap.com/docs/4.3/components/button-group/) - Update and Cancel buttons
+
 ### Code Overview
 
-* H1
-     * H2
-          * H3
+#### onSave Updates
+
+The onSave method will need to be updated to "Update" instead of "Add"
+
+#### Form
+
+The selected session list item will need to be queried, along with the sessions. We will update the onControlRendering method utilize the "web" [request execution](https://gunjandatta.github.io/dev/request-execution) _wait flag_ to ensure the requests are executed in order. This will be needed to ensure the selected session is selected, when creating the dropdown items. The update sessions common method will need to be updated to include the selected session item id.
 
 ### [editForm.ts](https://raw.githubusercontent.com/gunjandatta/sp-forms/master/src/forms/editForm.ts)
 
