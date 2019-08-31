@@ -1,6 +1,6 @@
 # SharePoint 2013/Online Custom List Forms
 
-This demo will give a step-by-step tutorial of creating custom list forms.
+This demo will give a step-by-step tutorial of creating custom list forms. The list form will display a registration form for sessions.
 
 ## Required Tools
 
