@@ -65,3 +65,12 @@ After adding the item, it will redirect you to the display form.
 From the display form, click on the "Edit" button and proceed to make an update. Validate the change after updating the form.
 
 ![Update Session Information](https://github.com/gunjandatta/sp-forms/blob/master/images/demo-update-session.png)
+
+#### Uninstall Solution
+
+Ensure you are view a "Classic Page". There is a link in the bottom left which will allow you to view the page in classic mode. Press (F-12 or Ctrl+Shift+I) to access the developer tools. Type in the following to load the library, to make the ```FormsDemo``` global variable available. Run the uninstall command to remove the solution.
+
+```js
+var s = document.createElement("script"); s.src = "/sites/demo/siteassets/sp-forms.js"; document.head.appendChild(s);
+FormsDemo.Configuration.uninstall()
+```
