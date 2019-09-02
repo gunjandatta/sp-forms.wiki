@@ -18,20 +18,4 @@ This code example will create a custom form for storing session information. The
 - [[src/forms/edit.ts|Step 9]] - Create the edit form.
 - [[src/index.ts|Step 10]] - This is the main entry point for the source code. It will generate the global variables and initialize the solution.
 
-### Next Steps
-
-This is just a code example, so I kept a lot of code within the various form code files. I encourage you to update this solution and further customize it for your client requirements. Below are some examples of what I recommend you do first.
-
-#### Custom Styling
-
-Add custom css/sass styling to the solution.
-
-#### Data Source
-
-Create a data source file, and move all of the code related to getting the list data here. Create various common methods for getting list data and update the forms to use these methods.
-
-#### Capacity
-
-Update the solution to count the number of registrations that already exist, and use the "disable" property for the dropdown list item to ensure it can't be selected.
-
 ### [[Next Step|Step 4]]
