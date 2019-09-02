@@ -74,3 +74,19 @@ Ensure you are view a "Classic Page". There is a link in the bottom left which w
 var s = document.createElement("script"); s.src = "/sites/demo/siteassets/sp-forms.js"; document.head.appendChild(s);
 FormsDemo.Configuration.uninstall()
 ```
+
+### Next Steps
+
+This is just a code example, so I kept a lot of code within the various form code files. I encourage you to update this solution and further customize it for your client requirements. Below are some examples of what I recommend you do first.
+
+#### Custom Styling
+
+Add custom css/sass styling to the solution.
+
+#### Data Source
+
+Create a data source file, and move all of the code related to getting the list data here. Create various common methods for getting list data and update the forms to use these methods.
+
+#### Capacity
+
+Update the solution to count the number of registrations that already exist, and use the "disable" property for the dropdown list item to ensure it can't be selected.
