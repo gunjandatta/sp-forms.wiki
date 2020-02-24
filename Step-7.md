@@ -12,8 +12,10 @@ The display form will display the selected session information.
 
 ### Code Overview
 
+* Hide the default list form
 * Display the built-in SharePoint Modal Dialog library to display a loading dialog
-* Once we have loaded the list item information, render the form and close the dialog
+* Load the session information
+* Render the form and close the dialog, after loading the session information
 
 ### [displayForm.ts](https://raw.githubusercontent.com/gunjandatta/sp-forms/master/src/forms/displayForm.ts)
 
