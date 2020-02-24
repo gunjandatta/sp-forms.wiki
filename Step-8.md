@@ -224,4 +224,4 @@ export const EditForm = (el: HTMLElement) => {
 }
 ```
 
-### [[Next Step|Step 10]]
+### [[Next Step|Step 9]]
