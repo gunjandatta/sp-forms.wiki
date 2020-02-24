@@ -1,31 +1,16 @@
 ### [[Previous Step|Step 4]]
 
-## Custom Intellisense
+## Forms Folder
 
 ### Code Overview
 
-* Session Information
-     * Intellisense reference for the session information
-     * This can be further customized with other information
-* Main source file for the forms folder
-     * Export the form components
-
-### [index.d.ts](https://raw.githubusercontent.com/gunjandatta/sp-forms/master/src/forms/index.d.ts)
-
-```ts
-export interface ISessionInfo {
-    itemId: number;
-    day: string;
-    time: string;
-}
-```
+The index.ts file is the default file referenced when importing it. We will export all components by default.
 
 ### [index.ts](https://raw.githubusercontent.com/gunjandatta/sp-forms/master/src/forms/index.ts)
 
 ```ts
 export * from "./displayForm";
 export * from "./editForm";
-export * from "./newForm";
 ```
 
 ### [[Next Step|Step 6]]
