@@ -2,7 +2,7 @@
 - [[Configure Project|Step 2]]
 - [[Code Solution|Step 3]]
     - [[SharePoint Assets|Step 4]]
-    - [[Custom Intellisense|Step 5]]
+    - [[Forms Folder|Step 5]]
     - [[Common Methods|Step 6]]
     - [[New Form|Step 7]]
     - [[Display Form|Step 8]]
