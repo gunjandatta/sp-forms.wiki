@@ -4,14 +4,19 @@
 
 ### Code Overview
 
+* Global Variables
+     * It's good to get in the habit of defining your static variables in a single location.
+     * ListNames will define the names of the lists
+          * Main - The list containing the user selections
+          * Configuration - The solution's configuration list containing the available sessions
 * Lists
-     * Sessions
+     * Configuration - Sessions
           * Must be defined first, since we are using lookup fields
           * Stores the available speaker sessions
           * Store the available days in a choice field
           * Store the available time slots in a choice field
-          * Store the maximum capacity of the class
           * Create a calculated field to store the selected day and time, since choice fields cannot be referenced in lookup fields including the REST API
+          * Store the maximum capacity of the class _For future feature updates..._
           * Update the default view
      * Custom Forms Demo
           * Reference the sessions in a lookup field
@@ -28,7 +33,10 @@
 import { ContextInfo, Helper, List, SPTypes, Types } from "gd-sprest-bs";
 
 /** List Name */
-export const ListName = "Custom Forms Demo";
+export const ListNames = {
+    Configuration: "Sessions",
+    Main: "Custom Forms Demo"
+};
 
 /** Configuration */
 export const Configuration = Helper.SPConfig({
@@ -37,7 +45,7 @@ export const Configuration = Helper.SPConfig({
         /** Associated list with session information. */
         {
             ListInformation: {
-                Title: "Sessions",
+                Title: ListNames.Configuration,
                 BaseTemplate: SPTypes.ListTemplateType.GenericList
             },
             CustomFields: [
@@ -77,7 +85,7 @@ export const Configuration = Helper.SPConfig({
         /** List with Custom Forms */
         {
             ListInformation: {
-                Title: ListName,
+                Title: ListNames.Main,
                 BaseTemplate: SPTypes.ListTemplateType.GenericList
             },
             CustomFields: [
@@ -116,7 +124,7 @@ Configuration["createSampleData"] = () => {
         let idx3 = generateIndex(0, times.length - 1);
 
         // Add the list item
-        List("Sessions").Items().add({
+        List(ListNames.Configuration).Items().add({
             Title: classNames[idx1],
             SessionDay: sessions[idx2],
             SessionTime: times[idx3],
@@ -172,7 +180,7 @@ Configuration["updateListForms"] = () => {
                 '\tvar el = document.querySelector("#list-form");',
                 '',
                 '\t// Render the list form',
-                '\tFormsDemo.' + method + '(el);',
+                '\tnew FormsDemo.' + method + '(el);',
                 '}, "forms-demo");',
                 '</script>'
             ].join('\n')
@@ -183,7 +191,7 @@ Configuration["updateListForms"] = () => {
     }
 
     // Get the list forms
-    List(ListName).Forms().execute(forms => {
+    List(ListNames.Main).Forms().execute(forms => {
         // Parse the forms
         for (let i = 0; i < forms.results.length; i++) {
             // Add the webpart to the form
