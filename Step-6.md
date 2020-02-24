@@ -1,8 +1,8 @@
 ### [[Previous Step|Step 5]]
 
-## Common Methods
+## Data Source
 
-These are some common methods for the form.
+These are the methods used for getting the form data.
 
 ### Code Overview
 
