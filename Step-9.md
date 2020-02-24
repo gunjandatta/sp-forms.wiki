@@ -1,4 +1,4 @@
-### [[Previous Step|Step 9]]
+### [[Previous Step|Step 8]]
 
 ## Main Source File
 
@@ -29,4 +29,4 @@ window["FormsDemo"] = {
 Helper.SP.SOD.notifyScriptLoadedAndExecuteWaitingJobs("forms-demo");
 ```
 
-### [[Next Step|Step 11]]
+### [[Next Step|Step 10]]
