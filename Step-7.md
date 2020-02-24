@@ -1,4 +1,4 @@
-### [[Previous Step|Step 7]]
+### [[Previous Step|Step 6]]
 
 ## Display Form
 
@@ -136,4 +136,4 @@ export const DisplayForm = (el: HTMLElement) => {
 }
 ```
 
-### [[Next Step|Step 9]]
+### [[Next Step|Step 8]]
