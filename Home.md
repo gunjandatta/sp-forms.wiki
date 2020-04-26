@@ -2,6 +2,12 @@
 
 This demo will give a step-by-step tutorial of creating custom list forms. This solution will create custom list forms for users to register for sessions.
 
+![Update List Forms](https://github.com/gunjandatta/sp-forms/blob/master/images/demo-create-session.png)
+
+![View Session Information](https://github.com/gunjandatta/sp-forms/blob/master/images/demo-view-session.png)
+
+![Update Session Information](https://github.com/gunjandatta/sp-forms/blob/master/images/demo-update-session.png)
+
 ## Required Tools
 
 - [NodeJS](https://nodejs.org/en/)
