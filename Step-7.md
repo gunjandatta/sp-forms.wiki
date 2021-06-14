@@ -53,7 +53,7 @@ export class DisplayForm {
             title: "Session Information"
         });
 
-        // Set the sesion information
+        // Set the session information
         let sessionInfo = item["SessionsLU"] || {};
 
         // Render the form
@@ -61,20 +61,24 @@ export class DisplayForm {
             el,
             rows: [
                 {
-                    control: {
-                        label: "Registered Session:",
-                        type: Components.FormControlTypes.TextField,
-                        isReadonly: true,
-                        value: sessionInfo["Title"]
-                    }
-                },
-                {
-                    control: {
-                        label: "Session Information:",
-                        type: Components.FormControlTypes.TextField,
-                        isReadonly: true,
-                        value: sessionInfo["SessionInfo"]
-                    }
+                    columns: [
+                        {
+                            control: {
+                                label: "Registered Session:",
+                                type: Components.FormControlTypes.TextField,
+                                isReadonly: true,
+                                value: sessionInfo["Title"]
+                            }
+                        },
+                        {
+                            control: {
+                                label: "Session Information:",
+                                type: Components.FormControlTypes.TextField,
+                                isReadonly: true,
+                                value: sessionInfo["SessionInfo"]
+                            }
+                        }
+                    ]
                 }
             ]
         });
